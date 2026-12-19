@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">RIKOO Power Control</string>
+    <string name="accessibility_description">Dipakai hanya untuk menjalankan tombol menu daya dan restart yang dipilih pengguna di aplikasi RIKOO Power Control.</string>
+</resources>

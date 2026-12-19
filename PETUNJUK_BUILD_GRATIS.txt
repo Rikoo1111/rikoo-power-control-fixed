@@ -1,0 +1,39 @@
+RIKOO POWER CONTROL — BUILD APK GRATIS VIA GITHUB
+
+Anda tidak perlu Android Studio. GitHub Actions membangun APK di cloud.
+
+PENTING TENTANG GRATIS:
+- Buat repository PUBLIC agar penggunaan standard GitHub-hosted runner gratis.
+- Karena repository public, source code aplikasi dapat dilihat publik. Jangan unggah password, token, atau data pribadi.
+- Workflow ini hanya membangun APK debug untuk instalasi/pengujian.
+- APK hasil build diunduh sebagai Artifact dari halaman Actions. GitHub menyimpan artifact selama 14 hari pada workflow ini.
+
+LANGKAH:
+1. Buka https://github.com/ dan daftar/login akun gratis.
+2. Klik tombol + (kanan atas) > New repository.
+3. Repository name: rikoo-power-control
+4. Pilih Public. Jangan centang Add a README file.
+5. Klik Create repository.
+6. Di halaman repository, klik "uploading an existing file".
+7. Ekstrak ZIP proyek ini di komputer.
+8. Buka folder hasil ekstrak, pilih SEMUA ISI di dalam folder (termasuk folder .github; jika folder tersembunyi, aktifkan View > Show > Hidden items di File Explorer), lalu drag ke halaman upload GitHub.
+9. Klik Commit changes.
+10. Buka tab Actions. Jika diminta, klik "I understand my workflows, go ahead and enable them".
+11. Pilih workflow "Build RIKOO Power Control APK" di sisi kiri. Jika belum berjalan otomatis, klik Run workflow > Run workflow.
+12. Tunggu sampai tanda hijau (biasanya beberapa menit).
+13. Klik nama run yang selesai. Di bagian Artifacts, klik "RIKOO-Power-Control-APK" untuk mengunduh ZIP artifact.
+14. Ekstrak ZIP artifact. Di dalamnya ada app-debug.apk.
+15. Kirim APK ke Redmi 15, buka file tersebut, lalu izinkan instalasi dari sumber ini bila Android meminta.
+
+AKTIFKAN FITUR:
+1. Buka RIKOO Power Control.
+2. Tekan Shutdown atau Restart.
+3. Saat diminta, buka pengaturan Aksesibilitas.
+4. Cari aplikasi yang didownload/diunduh > RIKOO Power Control, lalu aktifkan.
+5. Kembali ke aplikasi.
+
+BATASAN:
+- Tidak perlu root dan tidak perlu koneksi internet untuk memakai tombol setelah terinstal.
+- Shutdown membuka dialog daya Android; pilih Matikan dari dialog sistem.
+- Restart memakai aksi global aksesibilitas Android. Beberapa versi Xiaomi HyperOS dapat membatasi aksi ini. Jika gagal, gunakan dialog daya sistem dan pilih Restart.
+- Aksesibilitas adalah izin sensitif. Aktifkan hanya jika Anda mempercayai APK yang dibuat dari source ini.
